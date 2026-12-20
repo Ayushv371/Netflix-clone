@@ -39,52 +39,6 @@ Netflix/
         └── pages/            # HomePage, BrowsePage, SearchPage, WatchlistPage, LoginPage, RegisterPage
 ```
 
-## Quick Start
-
-### 1. Install Dependencies
-
-From the `D:\Codes\Netflix` directory:
-
-```bash
-npm run install:all
-```
-
-### 2. Configure MongoDB & Environment
-
-Edit `backend/.env` (created automatically from `.env.example`):
-
-```env
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/netflix_clone
-JWT_SECRET=netflix_clone_dev_jwt_secret_change_in_production
-JWT_EXPIRES_IN=7d
-CLIENT_URL=http://localhost:5173
-NODE_ENV=development
-```
-
-> Using **MongoDB Atlas**? Replace `MONGO_URI` with your Atlas connection string.
-
-### 3. Seed the Database
-
-```bash
-npm run seed
-```
-
-This populates **18 movies and TV series** plus a demo account:
-- **Email:** `demo@netflixclone.dev`
-- **Password:** `password123`
-
-### 4. Run Backend & Frontend
-
-Open two terminals in `D:\Codes\Netflix`:
-
-```bash
-# Terminal 1 — Express API (http://localhost:5000)
-npm run dev:backend
-
-# Terminal 2 — React + Vite App (http://localhost:5173)
-npm run dev:frontend
-```
 
 ## RESTful API Reference
 
