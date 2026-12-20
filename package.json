@@ -1,0 +1,13 @@
+{
+  "name": "netflix-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack Netflix Clone (React, Vite, Node.js, Express, MongoDB, Tailwind CSS)",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed"
+  }
+}
